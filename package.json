@@ -1,0 +1,10 @@
+{
+  "name": "patentflow-ai",
+  "version": "1.0.0",
+  "description": "AI-powered patent management platform",
+  "main": "index.js",
+  "scripts": {},
+  "keywords": [],
+  "author": "",
+  "license": "ISC"
+}
